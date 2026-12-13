@@ -1,4 +1,4 @@
-FROM lscr.io/linuxserver/beets:2.5.1-ls303
+FROM lscr.io/linuxserver/beets:2.15.0-ls365
 
 # Install dependencies
 COPY requirements.txt .
